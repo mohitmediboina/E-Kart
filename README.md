@@ -8,6 +8,15 @@ E-Kart is a simple full-stack e-commerce demo application built with a Node.js/E
 <img width="1864" height="957" alt="image" src="https://github.com/user-attachments/assets/440b4a0b-2c77-4286-af38-390184294f7d" />
 <img width="1897" height="960" alt="image" src="https://github.com/user-attachments/assets/d7d78161-1172-4687-b762-8a13c145c5bb" />
 <img width="1888" height="1029" alt="image" src="https://github.com/user-attachments/assets/827349f6-b4ac-468f-b343-8c8077ca9bda" />
+<img width="1068" height="891" alt="image" src="https://github.com/user-attachments/assets/c6c5142b-6c2c-490f-86d3-ff43c61bf3d2" />
+<img width="1071" height="895" alt="image" src="https://github.com/user-attachments/assets/71c45ede-4704-425f-acc4-7ed48dbc43b0" />
+
+
+
+Uploading Demo1_E-Kart.mp4…
+
+
+Uploading Demo2_E-kart.mp4…
 
 
 **Repository layout**
