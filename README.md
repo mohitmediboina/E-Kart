@@ -2,6 +2,14 @@
 
 E-Kart is a simple full-stack e-commerce demo application built with a Node.js/Express backend, MongoDB for data storage, and a Vite + React frontend. The app demonstrates product listing, basic search/filtering, and a small seed dataset to populate the database.
 
+**Demo**
+<img width="1897" height="1020" alt="image" src="https://github.com/user-attachments/assets/573001bc-cc33-4396-ac74-af2fa205c6ad" />
+<img width="1902" height="1027" alt="image" src="https://github.com/user-attachments/assets/aad5dbc9-a317-4b12-b4ca-e509359a2a7b" />
+<img width="1864" height="957" alt="image" src="https://github.com/user-attachments/assets/440b4a0b-2c77-4286-af38-390184294f7d" />
+<img width="1897" height="960" alt="image" src="https://github.com/user-attachments/assets/d7d78161-1172-4687-b762-8a13c145c5bb" />
+<img width="1888" height="1029" alt="image" src="https://github.com/user-attachments/assets/827349f6-b4ac-468f-b343-8c8077ca9bda" />
+
+
 **Repository layout**
 - `backend/` - Express API, database models, and seed script.
 - `frontend/` - Vite + React UI, components, and pages.
